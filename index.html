@@ -135,6 +135,7 @@ button{font:inherit;color:inherit;cursor:pointer}
   <div class="wrap">
     <div class="sh"><h2>Projects</h2><p>Open any project for the full write-up: the problem, how it works, what I did and every tool used.</p></div>
     <div class="feat" id="feat"></div>
+    <h3 class="more">More projects</h3>
     <ul class="plist" id="rest"></ul>
   </div>
 </section>
@@ -365,6 +366,36 @@ footer .wrap{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
 @media(max-width:700px){.tour{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:900px){.pgrid{grid-template-columns:minmax(0,1fr)}.glance{position:static;order:0}}
 @media(max-width:560px){.pn{grid-template-columns:minmax(0,1fr)}.pn a:last-child{text-align:left}.stack th{width:38%}}
+
+/* projects layout */
+#feat.feat{grid-template-columns:repeat(2,minmax(0,1fr));gap:64px 40px;margin-bottom:72px}
+#feat .fp{display:flex;flex-direction:column;gap:0;align-items:stretch}
+#feat .fp.lead{grid-column:1/-1}
+#feat .fp .pvid,#feat .fp .shot{order:0;margin-bottom:22px;border:1px solid var(--line)}
+#feat .fx{display:block}
+#feat .lead .fx{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:12px 48px;align-items:start}
+#feat .fp h3{font-size:clamp(24px,2.3vw,30px);margin:6px 0 10px;line-height:1.15}
+#feat .lead h3{font-size:clamp(30px,3.4vw,44px);margin-top:4px}
+#feat .fp p{margin:0 0 4px;max-width:60ch}
+#feat .lead p{font-size:18px}
+#feat .lk{margin-top:12px;gap:4px 22px}
+#feat .lk a.rd{color:var(--red)}
+#rest .pr{position:relative;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr) 32px;gap:6px 40px;padding:26px 0;align-items:baseline;transition:background .25s}
+#rest .pr h3 a::after{content:"";position:absolute;inset:0}
+#rest .pr p{margin:0;color:var(--ink2)}
+#rest .pr .ar{justify-self:end;font-size:22px;color:var(--ink2);transition:transform .3s var(--out),color .25s}
+#rest .pr:hover .ar{transform:translateX(6px);color:var(--red)}
+#rest .pr:hover h3 a{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
+#rest .pr:focus-within{outline:2px solid var(--red);outline-offset:4px}
+#rest .pr h3 a:focus-visible{outline:none}
+@media(max-width:820px){#feat.feat{grid-template-columns:minmax(0,1fr);gap:56px}#feat .lead .fx{grid-template-columns:minmax(0,1fr)}#rest .pr{grid-template-columns:minmax(0,1fr) 24px}#rest .pr p{grid-column:1/2}#rest .pr .ar{grid-row:1;grid-column:2}}
+#work .more{font:600 15px "Titillium Web",system-ui,sans-serif;color:var(--ink2);margin:0 0 14px;letter-spacing:.01em}
+#feat .fp .shot img{transition:transform .8s var(--out)}
+#feat .fp:hover .shot img{transform:scale(1.015)}
+#feat .fp:hover h3 a{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
+#work .cat{font:600 13px "Titillium Web",system-ui,sans-serif;letter-spacing:.03em;color:var(--red);margin-bottom:6px}
+#work .cat+.ctx{margin-top:-2px}
+#feat .fp .shot img{aspect-ratio:16/9;object-fit:cover}
 </style>
 <main id="proj" hidden><div class="wrap" id="pv"></div></main>
 <dialog id="lb" aria-label="Enlarged image"><button class="lbx" aria-label="Close">✕</button><img id="lbimg" alt=""><p id="lbcap"></p></dialog>
@@ -379,7 +410,7 @@ const GH="https://github.com/Maleeha-Asghar";
 
 /* ---------------- project data ---------------- */
 const P=[
-{id:"immerse",t:"IMMERSE Urban Analytics System",short:"IMMERSE",ctx:"Final year project · UMT",when:"2025–2026",metric:"",feat:1,
+{id:"immerse",t:"IMMERSE Urban Analytics System",short:"IMMERSE",cat:"Computer vision",ctx:"Final year project · UMT",when:"2025–2026",metric:"",feat:1,
  logo:["img/immerse-logo-light.png","img/immerse-logo-dark.png"],film:"immerse-product",fcap:"Fire, flood and accident detection across dashcam, CCTV and drone feeds, the events map with drone tracking, AR emergency guidelines, email alerts, and drone landing zone detection.",falt:"IMMERSE product video: hazard detection on dashcam, CCTV and drone footage, emergency response and drone landing zone detection",
  card:"One dashboard that watches dashcam, CCTV and drone video, detects fires, floods and accidents, keeps drones safe, and tells responders what to do next.",
  cov:["Computer vision","Drone safety","RAG emergency guidance","Deployed on AWS"],
@@ -395,7 +426,7 @@ const P=[
  role:["Built the detection and segmentation pipeline for fires, accidents and floods with YOLOv8 and DeepLabV3.","Developed the drone safety modules: mid-air collision detection, trajectory analysis and safe landing-zone assessment with geospatial processing.","Integrated the AR overlays and the document retrieval that shows disaster-response guidelines next to detected events.","Built the dashboards with live alerts, maps, email notifications, hazard and landing reports, and image galleries."],
  credit:"A three-person final year project with Ayesha Tariq and Ghayoor Fatima, advised by Daniyal Adeeb.",
  stack:[["Languages","Python, HTML, CSS, JavaScript"],["Detection & segmentation","YOLOv8 (Ultralytics), DeepLabV3 with MobileNetV3-Large"],["Deep learning","PyTorch, TensorFlow"],["Vision & imaging","OpenCV, PIL, NumPy, SciPy"],["Video","FFmpeg"],["Geospatial","GeoPandas, Folium, Pandas"],["RAG & LLMs","ChromaDB, Mistral, Google Gemini"],["Interface","Gradio"],["Storage","SQLite"],["Alerts","Email over SMTP (STARTTLS / SSL)"],["Testing","pytest"],["Deployment","AWS EC2, Ubuntu, systemd, nginx"],["Version control","Git, GitHub"]]},
-{id:"rag-techniques",film:"rag-product",fcap:"A walk through the live catalogue: search, filters by category and score, then one technique opened with its diagram, description, score breakdown and radar chart.",falt:"Tour of the 213 Advanced RAG Techniques catalogue",t:"213 Advanced RAG Techniques",short:"RAG Techniques",c:"#2f9e5b",ctx:"FiveRivers Technologies",when:"2026",metric:"213 techniques",feat:1,
+{id:"rag-techniques",cat:"Research · RAG",film:"rag-product",fcap:"A walk through the live catalogue: search, filters by category and score, then one technique opened with its diagram, description, score breakdown and radar chart.",falt:"Tour of the 213 Advanced RAG Techniques catalogue",t:"213 Advanced RAG Techniques",short:"RAG Techniques",c:"#2f9e5b",ctx:"FiveRivers Technologies",when:"2026",metric:"213 techniques",feat:1,
  repo:GH+"/213-Advanced-RAG-Techniques",live:"https://maleeha-asghar.github.io/213-Advanced-RAG-Techniques/",
  card:"An open, searchable catalogue of retrieval-augmented generation (RAG) techniques, with scorecards, filters and diagrams that help engineers choose the right method.",
  cov:["RAG research","Interactive dashboard","Scoring & comparison","Supabase backend"],
@@ -412,7 +443,17 @@ const P=[
  stack:[["Frontend","HTML, CSS, JavaScript (ES modules)"],["Charts","Chart.js (radar charts)"],["Database & auth","Supabase (PostgreSQL, Supabase Auth for the admin panel)"],["Forms","Formspree (technique suggestions and data corrections)"],["Hosting","GitHub Pages"],["Content","An illustrated diagram for each technique"]]},
 
 
-{id:"compass",t:"Compass Opportunity Workspace",short:"Compass",c:"#2f62e0",ctx:"FiveRivers Technologies",when:"2026",metric:"16 agents",feat:1,
+{id:"agent8088",t:"Agentic AI research",short:"Agent8088",c:"#d10500",ctx:"Palindrome Research Labs",when:"",metric:"",cat:"Agentic AI · Research and development",live:"https://palindromerl.com",liveLabel:"Visit Palindrome Research Labs ↗",liveShort:"palindromerl.com ↗",liveDt:"Lab website",repo:"https://github.com/palindrome-rl/AGENT8088",
+ card:"Research on making local AI agents finish long, real-world tasks: harness engineering, loop engineering, benchmarking, failure analysis, evaluation fixes and a long-horizon memory system.",
+ cov:["Agent benchmarking","Failure analysis","Verification","Long-horizon memory"],
+ sum:"Work on the open-source Agent8088 agentic harness and other local agents, focused on one question: when an agent says a task is done, is it really done?",
+ problem:["Agents running on small local models look capable in short demos but often stall or quietly fail on long, real-world tasks.","Evaluation can make this worse: if the checks themselves are buggy, failures get reported as successes."],
+ does:["<b>Harness engineering:</b> work on the Agent8088 harness, the layer around the model that gives it tools, guidance and checks.","<b>Loop engineering:</b> shaping the agent loop of plan, act, check and retry so long runs keep making progress and only stop when the task is verified.","<b>Benchmarking</b> of Agent8088 and other local agents on real-world and long-running tasks with small local models.","<b>Failure analysis</b> of success rates and failure patterns.","<b>Evaluation fixes:</b> reproduced and fixed bugs so 'verified task completion' measures what it claims to.","<b>Verification:</b> worked on the layer that checks whether a task was truly completed.","<b>Long-horizon memory:</b> a deterministic-first memory system so agents keep reliable context over long runs."],
+ how:[["Benchmark","Run agents on realistic, long tasks with small local models."],["Diagnose","Study where and why runs fail."],["Fix the measuring stick","Reproduce and correct evaluation bugs."],["Strengthen","Improve the verification layer and long-run guidance."],["Remember","Give agents deterministic-first, long-horizon memory."]],
+ role:["Designed the memory system.","Worked on the verification layer and long-run guidance.","Ran benchmarks and failure analysis; fixed evaluation bugs.","Led user research and survey design, turned feedback into release priorities, and worked on demos and onboarding."],
+ stack:[["Language","Python"],["Models","Small local language models"],["Focus areas","Harness engineering, loop engineering, evaluation, verification, memory"]]},
+
+{id:"compass",t:"Compass Opportunity Workspace",short:"Compass",c:"#2f62e0",ctx:"",when:"",metric:"16 agents",cat:"Agentic AI",
  repo:GH+"/Compass-Opportunity-Workspace",
  card:"A multi-agent system that helps students find, check, rank and track scholarships, internships, fellowships and research openings, then plan deadlines and draft documents.",
  cov:["Multi-agent (LangGraph)","Web search & extraction","Eligibility & deadlines","React + FastAPI app"],shot:"img/compass-architecture.jpg",
@@ -424,17 +465,7 @@ const P=[
  role:["Designed the multi-agent architecture and the LangGraph workflow.","Built the agents (16 in total, including intent router, profile, search planner, extraction, table and image extraction, source verification, eligibility, deadline extraction, verification and planning, prioritisation, drafting, tracker and notification).","Built the FastAPI backend, Supabase schema and row-level security, background jobs and the React frontend.","Wrote an automated test suite (22 test files) and a golden-set evaluation runner to measure extraction quality."],
  stack:[["Language","Python, TypeScript"],["Agents & LLMs","LangGraph, LangChain, Groq (main agents), Mistral (optional: vision, embeddings, extraction)"],["Backend","FastAPI, Uvicorn, Pydantic, httpx"],["Search & scraping","Tavily, trafilatura, BeautifulSoup, Playwright (optional)"],["Documents","PyMuPDF (PDF), Tesseract OCR, Pillow"],["Matching","RapidFuzz"],["Data & auth","Supabase: PostgreSQL, Auth, Storage, row-level security"],["Email","Resend"],["Frontend","React 19, Vite, Framer Motion, React Hot Toast, Lucide icons"],["Deployment","Render (API), Vercel (frontend)"],["Testing","pytest, golden-set extraction evaluation"]]},
 
-{id:"agent8088",t:"Agentic AI research",short:"Agent8088",c:"#d10500",ctx:"Palindrome Research Labs",when:"",metric:"",
- card:"Research on making local AI agents finish long, real-world tasks: harness engineering, loop engineering, benchmarking, failure analysis, evaluation fixes and a long-horizon memory system.",
- cov:["Agent benchmarking","Failure analysis","Verification","Long-horizon memory"],
- sum:"Work on the open-source Agent8088 agentic harness and other local agents, focused on one question: when an agent says a task is done, is it really done?",
- problem:["Agents running on small local models look capable in short demos but often stall or quietly fail on long, real-world tasks.","Evaluation can make this worse: if the checks themselves are buggy, failures get reported as successes."],
- does:["<b>Harness engineering:</b> work on the Agent8088 harness, the layer around the model that gives it tools, guidance and checks.","<b>Loop engineering:</b> shaping the agent loop of plan, act, check and retry so long runs keep making progress and only stop when the task is verified.","<b>Benchmarking</b> of Agent8088 and other local agents on real-world and long-running tasks with small local models.","<b>Failure analysis</b> of success rates and failure patterns.","<b>Evaluation fixes:</b> reproduced and fixed bugs so 'verified task completion' measures what it claims to.","<b>Verification:</b> worked on the layer that checks whether a task was truly completed.","<b>Long-horizon memory:</b> a deterministic-first memory system so agents keep reliable context over long runs."],
- how:[["Benchmark","Run agents on realistic, long tasks with small local models."],["Diagnose","Study where and why runs fail."],["Fix the measuring stick","Reproduce and correct evaluation bugs."],["Strengthen","Improve the verification layer and long-run guidance."],["Remember","Give agents deterministic-first, long-horizon memory."]],
- role:["Designed the memory system.","Worked on the verification layer and long-run guidance.","Ran benchmarks and failure analysis; fixed evaluation bugs.","Led user research and survey design, turned feedback into release priorities, and worked on demos and onboarding."],
- stack:[["Language","Python"],["Models","Small local language models"],["Focus areas","Harness engineering, loop engineering, evaluation, verification, memory"]]},
-
-{id:"f1-grid",t:"F1 Grid",short:"F1 Grid",c:"#ff7a00",ctx:"FiveRivers Technologies",when:"2026",metric:"RAG chatbot",
+{id:"f1-grid",t:"F1 Grid",short:"F1 Grid",c:"#ff7a00",ctx:"",when:"",metric:"RAG chatbot",cat:"Generative AI · RAG",
  card:"A RAG chatbot that answers Formula 1 questions using real race results, lap times, telemetry, standings and historical records.",
  cov:["RAG","Sports data","Chatbot"],
  sum:"A retrieval-augmented chatbot for Formula 1. Instead of guessing, it looks up the relevant race data first and answers from it.",
@@ -444,7 +475,7 @@ const P=[
  role:["Built the retrieval pipeline and the chatbot."],
  stack:[["Language","Python"],["Approach","Retrieval-augmented generation (RAG)"],["Data","Race results, lap times, telemetry, standings, history"]]},
 
-{id:"jira",t:"Task Assignment Automation",short:"Jira assignee",c:"#7a3fd1",ctx:"NLP project",when:"",metric:"≈84% val. accuracy",
+{id:"jira",t:"Task Assignment Automation",short:"Jira assignee",cat:"NLP · Machine learning",c:"#7a3fd1",ctx:"NLP project",when:"",metric:"≈84% val. accuracy",
  card:"An NLP model that reads a Jira issue and recommends which team member should take it.",
  cov:["NLP","Text classification","Streamlit app"],
  sum:"A machine learning system that recommends the right assignee for a Jira ticket from its description and task details.",
@@ -454,7 +485,7 @@ const P=[
  role:["Built the full pipeline: preprocessing, features, model training and evaluation, and the app."],
  stack:[["Language","Python"],["ML","TensorFlow"],["NLP","NLTK, TF-IDF"],["Interface","Streamlit"],["Data source","Jira issues"]]},
 
-{id:"ecommerce",t:"E-commerce Device Usage Analysis",short:"E-commerce",c:"#008fa6",ctx:"Data analysis project",when:"",metric:"Regression in R",
+{id:"ecommerce",t:"E-commerce Device Usage Analysis",short:"E-commerce",cat:"Data analysis",c:"#008fa6",ctx:"Data analysis project",when:"",metric:"Regression in R",
  card:"A statistical study of how customers behave on an e-commerce website versus its mobile app.",
  cov:["Statistics","Regression","Data visualisation"],
  sum:"A multiple regression analysis in R that compares customer behaviour across the website and the mobile app.",
@@ -481,21 +512,21 @@ function mountFilms(){document.querySelectorAll("[data-film]:not([data-on])").fo
 
 const links=p=>`${p.live?`<a href="${p.live}" rel="noopener">Live site ↗</a>`:""}${p.repo?`<a href="${p.repo}" rel="noopener">${ghIco}GitHub</a>`:""}<a href="#p-${p.id}">Read write-up →</a>`;
 const covs=p=>`<ul class="cov" aria-label="Covers">${p.cov.map(c=>`<li>${c}</li>`).join("")}</ul>`;
-$("#feat").innerHTML=P.filter(p=>p.feat).map(p=>`<article class="fp"><div>${top(p)}<h3><a href="#p-${p.id}">${p.t}</a></h3><p>${p.card}</p><div class="lk">${links(p)}</div></div>${p.film?filmHTML(true,p):`<a class="shot" href="#p-${p.id}" tabindex="-1" aria-hidden="true"><img src="${p.shot}" alt="" loading="lazy" decoding="async"></a>`}</article>`).join("");
+{const F=P.filter(p=>p.feat);$("#feat").innerHTML=F.map((p,k)=>`<article class="fp${k===0||(k===F.length-1&&F.length%2===0)?" lead":""}">${p.film?filmHTML(true,p):`<a class="shot" href="#p-${p.id}" tabindex="-1" aria-hidden="true"><img src="${p.shot}" alt="" loading="lazy" decoding="async"></a>`}<div class="fx"><div>${p.cat?`<div class="cat">${p.cat}</div>`:""}${top(p)}<h3><a href="#p-${p.id}">${p.t}</a></h3></div><div><p>${p.card}</p><div class="lk"><a class="rd" href="#p-${p.id}">Read the write-up →</a>${p.live?`<a href="${p.live}" rel="noopener">${p.liveShort||"Live site ↗"}</a>`:""}${p.repo?`<a href="${p.repo}" rel="noopener">${ghIco}GitHub</a>`:""}</div></div></div></article>`).join("")}
 mountFilms();
-$("#rest").innerHTML=P.filter(p=>!p.feat).map(p=>`<li class="pr"><div>${top(p)}<h3><a href="#p-${p.id}">${p.t}</a></h3></div><div><p>${p.card}</p></div><div class="lk">${links(p)}</div></li>`).join("");
+$("#rest").innerHTML=P.filter(p=>!p.feat).map(p=>`<li class="pr"><div>${p.cat?`<div class="cat">${p.cat}</div>`:""}${top(p)}<h3><a href="#p-${p.id}">${p.t}</a></h3></div><p>${p.card}</p><span class="ar" aria-hidden="true">→</span></li>`).join("");
 
 /* ---------------- project page ---------------- */
 function page(p){const i=P.indexOf(p),pv=P[(i-1+P.length)%P.length],nx=P[(i+1)%P.length];
- const gl=p.glance||[...(p.metric?[["Result",p.metric]]:[]),["Context",p.ctx],["Main tools",p.stack.slice(0,3).map(s=>s[1]).join("; ")]];
+ const gl=p.glance||[...(p.metric?[["Result",p.metric]]:[]),...(p.ctx?[["Context",p.ctx]]:[]),["Main tools",p.stack.slice(0,3).map(s=>s[1]).join("; ")]];
  const sec=(h,body)=>`<section><h2>${h}</h2>${body}</section>`;
  const tbl=rows=>`<table class="stack"><tbody>${rows.map(r=>`<tr><th scope="row">${r[0]}</th><td>${r[1]}</td></tr>`).join("")}</tbody></table>`;
  return `<div class="crumb"><a href="#work">← All projects</a><span style="color:var(--ink2)">Project ${i+1} of ${P.length}</span></div>
  <header class="ptop">${p.logo?`<div class="plogo"><img class="lg-l" src="${p.logo[0]}" alt="${p.short} logo"><img class="lg-d" src="${p.logo[1]}" alt="${p.short} logo"></div>`:""}${top(p)}<h1>${p.t}</h1><p class="sum">${p.sum}</p>
- <div class="cta">${p.live?`<a class="lnk pri" href="${p.live}" rel="noopener">Open the live site ↗</a>`:""}${p.repo?`<a class="lnk${p.live?"":" pri"}" href="${p.repo}" rel="noopener">${ghIco}View on GitHub</a>`:""}${p.film?`<a class="lnk${p.live||p.repo?"":" pri"}" href="#p-${p.id}" data-jump="demo">Watch the product video</a>`:""}</div></header>
+ <div class="cta">${p.live?`<a class="lnk pri" href="${p.live}" rel="noopener">${p.liveLabel||"Open the live site ↗"}</a>`:""}${p.repo?`<a class="lnk${p.live?"":" pri"}" href="${p.repo}" rel="noopener">${ghIco}View on GitHub</a>`:""}${p.film?`<a class="lnk${p.live||p.repo?"":" pri"}" href="#p-${p.id}" data-jump="demo">Watch the product video</a>`:""}</div></header>
  <div class="pgrid">
   <aside class="glance" aria-label="At a glance"><h2>At a glance</h2><dl>${gl.map(g=>`<div><dt>${g[0]}</dt><dd>${g[1]}</dd></div>`).join("")}
-   ${p.live?`<div><dt>Live site</dt><dd><a href="${p.live}" rel="noopener">${p.live.replace(/^https:\/\/|\/$/g,"")}</a></dd></div>`:""}${p.repo?`<div><dt>Code</dt><dd><a href="${p.repo}" rel="noopener">${p.repo.replace("https://","")}</a></dd></div>`:""}</dl></aside>
+   ${p.live?`<div><dt>${p.liveDt||"Live site"}</dt><dd><a href="${p.live}" rel="noopener">${p.live.replace(/^https:\/\/|\/$/g,"")}</a></dd></div>`:""}${p.repo?`<div><dt>Code</dt><dd><a href="${p.repo}" rel="noopener">${p.repo.replace("https://","")}</a></dd></div>`:""}</dl></aside>
   <article class="pbody">
    ${sec("The problem",p.problem.map(x=>`<p>${x}</p>`).join(""))}
    ${sec("What it does",`<ul>${p.does.map(x=>`<li>${x}</li>`).join("")}</ul>`)}
