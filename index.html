@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Maleeha Asghar — AI/ML Engineer</title>
+<title>Maleeha Asghar</title>
 <meta name="claude:search" content="A clean personal portfolio for an AI/ML engineer. A short introduction, project cards that say what each project covers, and a full write-up page for every project with sections for the problem, features, how it works, her role and the complete tech stack, plus GitHub links. Also experience, skills, about and contact, and an optional small 3D racing area where visitors can drive a lap past the projects.">
 <meta name="description" content="Maleeha Asghar, AI/ML engineer in Lahore working on agentic AI, RAG, computer vision and NLP. Projects, write-ups and contact.">
 <meta name="theme-color" content="#f1f2f1" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#232323" media="(prefers-color-scheme: dark)">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%23101114'/%3E%3Cpath d='M7 23V9l5 8 5-8v14M20 23l3.5-14L27 23M21.2 18h4.6' stroke='%23fff' stroke-width='2.4' fill='none' stroke-linejoin='round'/%3E%3Cpath d='M5 27h22' stroke='%23e10600' stroke-width='2.5'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%23232323'/%3E%3Cpath d='M7 23V9l5 8 5-8v14M20 23l3.5-14L27 23M21.2 18h4.6' stroke='%23f1f2f1' stroke-width='2.4' fill='none' stroke-linejoin='round'/%3E%3Cpath d='M5 27h22' stroke='%23d77b98' stroke-width='2.5'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Titillium+Web:ital,wght@0,600;0,700;0,900;1,700;1,900&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
 <style>
@@ -551,7 +551,7 @@ $("#lb").addEventListener("click",e=>{if(e.target.id=="lb"||e.target.closest(".l
 let lastHome=0;
 function route(){const h=location.hash.slice(1);
  if(h.startsWith("p-")&&byId[h.slice(2)]){if(!$("#home").hidden)lastHome=scrollY;const p=byId[h.slice(2)];$("#pv").innerHTML=page(p);mountFilms();$("#home").hidden=true;$("#proj").hidden=false;document.title=p.t+" — Maleeha Asghar";scrollTo(0,0);setNav("work")}
- else{const wasProj=!$("#proj").hidden;$("#proj").hidden=true;$("#home").hidden=false;document.title="Maleeha Asghar — AI/ML Engineer";
+ else{const wasProj=!$("#proj").hidden;$("#proj").hidden=true;$("#home").hidden=false;document.title="Maleeha Asghar";
   const el=h&&document.getElementById(h);if(el)el.scrollIntoView();else if(wasProj)scrollTo(0,lastHome);onScroll()}}
 addEventListener("hashchange",route);
 
