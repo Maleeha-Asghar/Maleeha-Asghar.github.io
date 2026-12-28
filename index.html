@@ -88,7 +88,7 @@ button{font:inherit;color:inherit;cursor:pointer}
     <div>
       <h1>Maleeha Asghar</h1>
       <p class="lede">I build and test <b>AI agents, RAG systems and computer vision tools</b>. A lot of my time goes into checking whether they actually work: running benchmarks, reading traces and finding out why things fail.</p>
-      <div class="cta"><a class="lnk pri" href="#work">See my projects</a><a class="lnk" href="https://github.com/Maleeha-Asghar" rel="noopener"><svg class="gh"><use href="#gh"/></svg>GitHub</a><a class="lnk" href="#play">Drive a lap</a></div>
+      <div class="cta"><a class="lnk pri" href="#work">See my projects</a><a class="lnk" href="https://github.com/Maleeha-Asghar" rel="noopener"><svg class="gh"><use href="#gh"/></svg>GitHub</a></div>
     </div>
     <aside class="now" aria-label="Recent roles">
       <h2>Recent roles</h2>
@@ -187,7 +187,7 @@ button{font:inherit;color:inherit;cursor:pointer}
   <div class="wrap">
     <div class="sh"><h2>Skills</h2></div>
     <div class="skl">
-      <div><h3>Languages</h3><ul><li>Python</li><li>SQL</li><li>R</li></ul></div>
+      <div><h3>Languages</h3><ul><li>Python</li><li>SQL</li></ul></div>
       <div><h3>Agentic AI</h3><ul><li>Agent harnesses</li><li>Loop engineering</li><li>Multi-agent systems</li><li>Tool use and function calling</li><li>Long-horizon memory</li><li>Planning and self-verification</li><li>Agent evaluation and benchmarking</li><li>Failure analysis</li><li>Prompt and context engineering</li></ul></div>
       <div><h3>AI &amp; machine learning</h3><ul><li>LLMs</li><li>RAG</li><li>NLP</li><li>Computer vision</li><li>Deep learning</li><li>Model training and evaluation</li></ul></div>
       <div><h3>Frameworks &amp; libraries</h3><ul><li>LangChain</li><li>LangGraph</li><li>LlamaIndex</li><li>Hugging Face</li><li>PyTorch</li><li>TensorFlow</li><li>scikit-learn</li><li>OpenCV</li><li>NLTK</li><li>NumPy</li><li>Pandas</li></ul></div>
@@ -197,7 +197,7 @@ button{font:inherit;color:inherit;cursor:pointer}
     </div>
     <div class="about" id="about">
       <h2>About me</h2>
-      <div><p>I'm a Data Science graduate from UMT. I did an AI/ML internship at FiveRivers Technologies and now work on agentic AI at Palindrome Research Labs, where most of my time goes into testing agents and working out why they fail.</p><p>Outside work I crochet and keep up with Formula 1, which is why there's a race track further down this page.</p></div>
+      <div><p>I'm a Data Science graduate from UMT. I did an AI/ML internship at FiveRivers Technologies and now work on agentic AI at Palindrome Research Labs, where most of my time goes into testing agents and working out why they fail.</p><p>Outside work I crochet and keep up with Formula 1.</p></div>
     </div>
   </div>
 </section>
@@ -260,23 +260,6 @@ button{font:inherit;color:inherit;cursor:pointer}
 .howto{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:14px;color:#a9adb8;font-size:15px}
 .howto kbd{font:700 13px "Titillium Web",system-ui,sans-serif;border:1px solid #4a4f5c;border-bottom-width:3px;padding:0 6px;color:#fff;margin-right:2px}
 </style>
-<section class="sec" id="play" aria-label="Optional play area">
-  <div class="wrap">
-    <div class="sh"><h2>Pit lane</h2><p>Drive a lap of a small circuit where each gate is one of my projects.</p></div>
-    <div class="stage" id="stage">
-      <div class="poster" id="poster">
-        <div>
-          <svg class="tr" viewBox="0 0 420 150" aria-hidden="true"><path d="M40 110C10 110 10 60 45 56L150 46C190 42 190 12 225 14L330 22C390 26 400 70 360 82C330 90 340 120 300 124L120 128C90 129 80 110 40 110Z" fill="none" stroke="#3a3d47" stroke-width="16" stroke-linejoin="round"/><path d="M40 110C10 110 10 60 45 56L150 46C190 42 190 12 225 14L330 22C390 26 400 70 360 82C330 90 340 120 300 124L120 128C90 129 80 110 40 110Z" fill="none" stroke="#e10600" stroke-width="2.5" stroke-dasharray="8 6"/></svg>
-          <h3>Take a lap</h3>
-                    <div class="b"><button class="go" id="drive">Start engine</button><button id="watch">Watch autopilot</button></div>
-          <small id="ldmsg"></small>
-        </div>
-      </div>
-    </div>
-    <div class="howto"><span><kbd>↑</kbd><kbd>W</kbd> throttle</span><span><kbd>↓</kbd><kbd>S</kbd> brake</span><span><kbd>←</kbd><kbd>→</kbd> steer</span><span><kbd>C</kbd> camera</span><span><kbd>P</kbd> autopilot</span><span>On a phone, use the on-screen pedals.</span></div>
-  </div>
-</section>
-
 <style>
 .contact{padding:clamp(64px,9vw,112px) 0}
 .contact .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px 56px;align-items:center}
@@ -409,6 +392,11 @@ table.res thead th{font-weight:600;color:var(--ink2);font-size:13px;border-botto
 table.res tbody th{font-weight:400}
 table.res tr.hi th,table.res tr.hi td{font-weight:700;color:var(--ink)}
 table.res tr.hi th{box-shadow:inset 3px 0 0 var(--red);padding-left:14px}
+.tour.wide{grid-template-columns:minmax(0,1fr)}
+.tour.wide figure img{max-height:none}
+figure.chart{margin:0 0 22px}figure.chart img{width:100%;height:auto;display:block;border:1px solid var(--line);background:#fff}
+figure.chart figcaption,.tnote{font-size:14px;color:var(--ink2);margin:8px 0 0}
+.tnote{margin:-8px 0 18px}
 </style>
 <main id="proj" hidden><div class="wrap" id="pv"></div></main>
 <dialog id="lb" aria-label="Enlarged image"><button class="lbx" aria-label="Close">✕</button><img id="lbimg" alt=""><p id="lbcap"></p></dialog>
@@ -456,7 +444,7 @@ const P=[
  stack:[["Frontend","HTML, CSS, JavaScript (ES modules)"],["Charts","Chart.js (radar charts)"],["Database & auth","Supabase (PostgreSQL, Supabase Auth for the admin panel)"],["Forms","Formspree (technique suggestions and data corrections)"],["Hosting","GitHub Pages"],["Content","An illustrated diagram for each technique"]]},
 
 
-{id:"cost-investigator",t:"AI Cloud Cost Investigator",short:"Cost Investigator",cat:"Generative AI · Evaluation",c:"#c07a2a",ctx:"",when:"",metric:"",repo:"https://github.com/Maleeha-Asghar/ai-cloud-cost-investigator",card:"Works out which change caused a cloud cost spike and drafts a ticket for the owning team. On hard cases it names the right cause 66% of the time, against 48% for the best rule-based baseline, and blames the wrong change 0% of the time against the baseline's 1%.",cov:["LLM evaluation", "FinOps", "Human approval"],glance:[["Result", "99.5% right cause on 73 held-out cases"], ["Type", "Independent project"], ["Main tools", "Python, FastAPI, Next.js, PostgreSQL"]],sum:"Cloud bills spike and someone has to work out why. This pipeline finds the spike, gathers the changes that could explain it, lets an LLM pick the cause, and checks that answer in code before a person approves the ticket.",results:{"table": [["Method", "Held-out (73 cases)", "Harder cases (83)", "Wrong blame, harder cases"], ["Code only: top-ranked change", "63%", "18%", "82%"], ["Rule: latest change on the top driver", "77%", "18%", "82%"], ["Rule: keyword evidence scoring (tuned on dev)", "99%", "48%", "1%"], ["The investigator (Qwen4 35B A3B, fp8)", "99.5%", "66%", "0%"], ["Same, without the cost-note check", "99.5%", "70%", "4%"]], "hi": 3, "points": ["On normal cases it ties a well-tuned keyword rule (+1 point, 95% CI −1 to +4). Both beat the \"latest change\" rule by 22–23 points.", "On harder cases it's 18 points ahead of the keyword rule (CI +9 to +27, p < 0.001). Most of that comes from changes tagged to the wrong resource, where only reading the text finds the cause (15/15 against 0/15).", "Wrong blame went from 4% to 0% by sending a case to a person when the cited change's note doesn't describe a cost change. That cost 4 points of accuracy, and I picked the check on dev data before scoring.", "A first hard-case run found three problems. After fixing them, older causes went from 7/15 to 14/15 on fresh cases. A wider candidate window lowered dev accuracy, so I rejected it.", "Gemma 4 26B A4B through the same pipeline scored 92% and 58%, also with no wrong blame. A thousand investigations cost 9 cents with Qwen."]},measure:["Each case is a synthetic bill with one known cause, or none. An answer is the cause the method names, \"no cause\", or \"send to a person\".", "Accuracy is the share of answers that exactly match the known cause. Each case runs 3 times, so 73 held-out cases give 219 answers per model.", "Wrong blame is the share of answers that name a change that isn't the cause. Sending a case to a person counts as a miss, not as wrong blame, because no wrong ticket goes out.", "Gaps are tested with a paired bootstrap 95% confidence interval and a McNemar test on the cases where only one method was right.", "Prompts, rule weights and thresholds were tuned on dev only. The held-out set was scored once with everything frozen, and the harder cases were written and committed before any model saw them.", "Spike detection is scored separately: precision 0.88 (15 of 17 alerts were real) and recall 0.68 (15 of 22 spikes caught) on held-out data."],problem:["Cloud providers flag cost spikes, but finding the cause is mostly left to you. AWS has an AI investigation (Amazon Q) that looks for the CloudTrail event behind a spike; Azure's alerts say that cost moved and stop there.", "I wanted to try a different route and measure it. It works on FOCUS billing data, so it isn't tied to one provider, and it reads your own change feed, including changes that never show up in CloudTrail, like a log level, a feature flag or a commitment ending. I haven't compared it with the providers' own tools."],how:[["Ingest", "Validate FOCUS billing rows and roll them up per day."], ["Detect", "Find spikes against a weekday-adjusted baseline and split each one into the resources that drove it, usage versus price."], ["Investigate", "Code gathers up to 20 candidate changes and the model picks the cause or says none fits. Code rejects unknown IDs, causes dated after the spike and numbers it didn't compute, retries once, then hands the case to a person."], ["Approve", "A FinOps lead approves the exact ticket text. Nobody can approve their own request."], ["Dispatch", "The ticket goes to the owning team once, through an outbox."]],decisions:["A fixed workflow, not an agent: code does everything that has a right answer, and the model only picks the cause and words the ticket.", "Model output is untrusted and checked field by field. The model never sets the owner, amount, recipient or action.", "Exact money: Decimal everywhere, and fractions for the driver split.", "Approval is bound to a hash of the ticket, and each ticket is sent once.", "Synthetic data with a \"clean twin\" of each bill, the same data with the spikes removed, so accuracy and false alarms can both be measured.", "When no cause is confirmed, it shows a person the closest change instead of guessing."],limits:["Synthetic data only, and I wrote the generator, the prompt, the hard cases and the keyword rule myself. A keyword rule will probably do worse on real change notes; that's untested.", "Vague notes like \"Misc fixes\" always go to a person; none are solved.", "It only looks at changes from the last 72 hours, so older causes are never found.", "Small spikes are often missed: 4 of 11 that were 25–50% over normal were caught, against all 11 larger ones.", "Every result comes from Qwen4 35B A3B at fp8 behind an API. A 4-bit local copy through Ollama hasn't been scored."],role:["Built it on my own: the data generator, spike detection, the investigation pipeline, the approval flow, the dashboard and the evaluation."],stack:[["Backend", "Python 3.12, FastAPI, SQLAlchemy Core, Alembic"], ["Database", "PostgreSQL (SQLite for tests)"], ["Frontend", "Next.js 16"], ["Models", "Qwen4 35B A3B and Gemma 4 26B A4B (fp8); adapters for OpenAI-compatible APIs, Ollama and Anthropic"], ["Data", "FOCUS billing format; synthetic bills with clean twins"], ["Quality", "200+ unit, property, integration and browser tests, mypy strict, GitHub Actions CI"], ["Run", "Docker Compose"]]},
+{id:"cost-investigator",data:{"title": "The data", "intro": "47,520 billing rows: 264 resources over 180 days (1 March to 27 August 2026), $7.13M in total, in the FOCUS format. It's cleaner than a real bill: no credits, refunds or late corrections.", "tables": [["Data checks", [["Missing values", "0"], ["Duplicate rows (same day, resource and SKU)", "0"], ["Zero or negative costs", "0"], ["Resources with missing days", "0"], ["Rows charged above list price", "252, from the 3 planted price rises"]]], ["Test sets", [["Dev", "Writing the prompt, tuning the keyword rule and choosing the window: 113 cases"], ["Held-out", "Scored once with settings frozen: 73 cases"], ["Harder cases", "Six case types aimed at ways attribution can fail, committed before any model saw them: 83 cases per run"]]]]},galleries:[{"title": "The dashboard", "wide": true, "items": [["img/cci-anomaly.jpg", "Anomaly page", "The model's answer next to the simple rule's, the cost and change timeline with the anomaly window, and what drove the increase."], ["img/cci-approvals.jpg", "Approvals", "Each ticket waits for a FinOps lead, showing the exact text that will be sent and the computed facts behind it."]]}, {"title": "Exploring the data", "intro": "Before building the detector I looked at what the development data looks like, and each finding changed a design choice. The data is synthetic, so this describes the benchmark, not real cloud bills.", "wide": true, "items": [["img/cci-eda-total.jpg", "Spikes hide in the total", "The planted changes add only 8.1% to the bill, so the detector watches 126 separate series, one per service and account, instead of the total."], ["img/cci-eda-weekday.jpg", "Weekends are cheaper, and not equally", "Weekend cost is 78% of the average for Log Analytics but 101% for Object Storage. Adjusting expected cost per weekday and per series cut false alarms from 12 to 3."], ["img/cci-eda-spikes.jpg", "Spikes versus normal growth", "32 spikes from 33% to 453% above normal. Four slow growth patterns that shouldn't alert can be as large as a small spike, so size alone can't separate them."], ["img/cci-eda-causes.jpg", "One spike, several suspects", "26 of 29 causes happen on the first costly day, but a typical spike has 8.5 possible causes nearby, and up to 20."], ["img/cci-eda-decoy.jpg", "Why not just blame the latest change", "A harmless change came after the real cause. The latest-change rule gets every development case like this wrong, and this is where reading the notes has to earn its place."]]}],t:"AI Cloud Cost Investigator",short:"Cost Investigator",cat:"Generative AI · Evaluation",c:"#c07a2a",ctx:"",when:"",metric:"",repo:"https://github.com/Maleeha-Asghar/ai-cloud-cost-investigator",card:"Works out which change caused a cloud cost spike and drafts a ticket for the owning team. On hard cases it names the right cause 66% of the time, against 48% for the best rule-based baseline, and blames the wrong change 0% of the time against the baseline's 1%.",cov:["LLM evaluation", "FinOps", "Human approval"],glance:[["Result", "Hard cases: 66% right cause vs 48% for the best baseline; wrong blame 0% vs 1%"], ["Type", "Independent project"], ["Main tools", "Python, FastAPI, Next.js, PostgreSQL"]],sum:"Cloud bills spike and someone has to work out why. This pipeline finds the spike, gathers the changes that could explain it, lets an LLM pick the cause, and checks that answer in code before a person approves the ticket.",results:{"chart": ["img/cci-results-chart.png", "Right cause and wrong blame for every method. Every method sees the same candidate changes."], "tables": [{"rows": [["Method", "Held-out (73 cases)", "Harder cases (83)", "Wrong blame, harder cases"], ["Code only: top-ranked change", "63%", "18%", "82%"], ["Rule: latest change on the top driver", "77%", "18%", "82%"], ["Rule: keyword evidence scoring (tuned on dev)", "99%", "48%", "1%"], ["The investigator (Qwen4 35B A3B, fp8)", "99.5%", "66%", "0%"], ["Same, without the cost-note check", "99.5%", "70%", "4%"], ["Investigator with Gemma 4 26B A4B (fp8)", "92%", "58%", "0%"]], "hi": 3}, {"cap": "Harder cases by type", "rows": [["Case type", "Cases", "Latest-change rule", "Keyword scoring", "Investigator, Qwen", "Investigator, Gemma"], ["Tagged to the wrong resource", "15", "0", "0", "15", "15"], ["Real cause missing from the feed", "11", "0", "11", "11", "4"], ["Cause 2–3 days before, routine changes since", "15", "0", "13", "14", "14"], ["Planned test on another resource nearby", "15", "15", "15", "15", "15"], ["Vague note (\"Misc fixes and cleanup\")", "14", "0", "1", "4", "1"], ["Cause 4–6 days before, outside the window", "13", "0", "0", "0", "0"]], "hi": 0, "note": "Counts are each case's majority answer without the cost-note check. The biggest gap is changes tagged to the wrong resource, where only reading the text finds the cause."}, {"cap": "Choosing the cost-note check (Qwen, fresh seeds)", "rows": [["Check", "Right", "Sent to a person", "Wrong blame", "vs keyword rule"], ["No check", "175/249", "63/249", "11/249", "+22 pts (+13 to +32)"], ["Veto (in production)", "164/249", "85/249", "0/249", "+18 pts (+9 to +27)"], ["Agreement with the keyword rule", "116/249", "133/249", "0/249", "−2 pts (−5 to 0)"]], "hi": 1, "note": "I wrote the rule for choosing before seeing any checked result: the veto, unless it cost more than 2 points on dev. On dev both checks kept 332 of 339 runs right with no wrong blame."}, {"cap": "What failed, what I fixed", "rows": [["Problem found", "What I did", "Before", "After"], ["The number check rejected percentages the model quoted from the change itself (\"sampling 1% → 100%\")", "Allow percentages written in the cited change's own text; money still has to match a computed figure", "7/15", "12/13"], ["Causes 4–6 days old were never shown to the model", "Tried a 7-day window on dev: accuracy fell from 98% to 95%, so I rejected it and the page now says older changes weren't checked", "1/15", "0/12"], ["Vague notes: the model abstained or blamed a routine change", "No prompt change; code now shows a person the closest change and flags the vague note", "4/14", "2/15"]], "note": "Before and after use different seeds of the same six case types, so they aren't the same cases."}, {"cap": "Spike detection", "rows": [["", "Dev (32 spikes)", "Held-out (22 spikes)"], ["Precision", "0.91 (30/33)", "0.88 (15/17)"], ["Recall, all spikes", "0.94 (30/32)", "0.68 (15/22)"], ["Recall, medium and large spikes", "1.00 (25/25)", "1.00 (11/11)"], ["Recall, small spikes (25–50% over)", "0.71 (5/7)", "0.36 (4/11)"], ["False alarms per 100 series-months", "0.45", "0.48"], ["True driver in the top 3", "1.00 (30/30)", "1.00 (15/15)"], ["Median error of the excess-cost estimate", "1.8%", "1.7%"]]}], "points": ["On normal cases it ties a well-tuned keyword rule (+1 point, 95% CI −1 to +4). Both beat the latest-change rule by 22–23 points, mostly on cases where a harmless change lands on the same resource after the real cause.", "On harder cases it's 18 points ahead of the keyword rule (CI +9 to +27, p < 0.001; 16 cases only the investigator got right, 1 only the rule).", "99% of first answers passed the code checks. Median latency is 2.0 s, and 1,000 investigations cost $0.08 with Qwen ($0.24 with Gemma)."]},measure:["Each case is a synthetic bill with one known cause, or none. An answer is the cause the method names, \"no cause\", or \"send to a person\".", "Accuracy is the share of answers that exactly match the known cause. Each case runs 3 times, so 73 held-out cases give 219 answers per model.", "Wrong blame is the share of answers that name a change that isn't the cause. Sending a case to a person counts as a miss, not as wrong blame, because no wrong ticket goes out.", "Gaps are tested with a paired bootstrap 95% confidence interval and a McNemar test on the cases where only one method was right.", "Prompts, rule weights and thresholds were tuned on dev only. The held-out set was scored once with everything frozen, and the harder cases were written and committed before any model saw them.", "Spike detection is scored separately: precision 0.88 (15 of 17 alerts were real) and recall 0.68 (15 of 22 spikes caught) on held-out data."],problem:["Cloud providers flag cost spikes, but finding the cause is mostly left to you. AWS has an AI investigation (Amazon Q) that looks for the CloudTrail event behind a spike; Azure's alerts say that cost moved and stop there.", "I wanted to try a different route and measure it. It works on FOCUS billing data, so it isn't tied to one provider, and it reads your own change feed, including changes that never show up in CloudTrail, like a log level, a feature flag or a commitment ending. I haven't compared it with the providers' own tools."],how:[["Ingest", "Validate FOCUS billing rows and roll them up per day."], ["Detect", "Find spikes against a weekday-adjusted baseline and split each one into the resources that drove it, usage versus price."], ["Investigate", "Code gathers up to 20 candidate changes and the model picks the cause or says none fits. Code rejects unknown IDs, causes dated after the spike and numbers it didn't compute, retries once, then hands the case to a person."], ["Approve", "A FinOps lead approves the exact ticket text. Nobody can approve their own request."], ["Dispatch", "The ticket goes to the owning team once, through an outbox."]],decisions:["A fixed workflow, not an agent: code does everything that has a right answer, and the model only picks the cause and words the ticket.", "Model output is untrusted and checked field by field. The model never sets the owner, amount, recipient or action.", "Exact money: Decimal everywhere, and fractions for the driver split.", "Approval is bound to a hash of the ticket, and each ticket is sent once.", "Synthetic data with a \"clean twin\" of each bill, the same data with the spikes removed, so accuracy and false alarms can both be measured.", "When no cause is confirmed, it shows a person the closest change instead of guessing."],limits:["Synthetic data only, and I wrote the generator, the prompt, the hard cases and the keyword rule myself. A keyword rule will probably do worse on real change notes; that's untested.", "Vague notes like \"Misc fixes\" always go to a person; none are solved.", "It only looks at changes from the last 72 hours, so older causes are never found.", "Small spikes are often missed: 4 of 11 that were 25–50% over normal were caught, against all 11 larger ones.", "Every result comes from Qwen4 35B A3B at fp8 behind an API. A 4-bit local copy through Ollama hasn't been scored."],role:["Built it on my own: the data generator, spike detection, the investigation pipeline, the approval flow, the dashboard and the evaluation."],stack:[["Backend", "Python 3.12, FastAPI, SQLAlchemy Core, Alembic"], ["Database", "PostgreSQL (SQLite for tests)"], ["Frontend", "Next.js 16"], ["Models", "Qwen4 35B A3B and Gemma 4 26B A4B (fp8); adapters for OpenAI-compatible APIs, Ollama and Anthropic"], ["Data", "FOCUS billing format; synthetic bills with clean twins"], ["Quality", "200+ unit, property, integration and browser tests, mypy strict, GitHub Actions CI"], ["Run", "Docker Compose"]]},
 
 {id:"agent8088",limits:["I'm still testing whether Pave improves recovery with real models, so I can't claim that yet."],doesTitle:"What I work on",t:"Agentic AI research",short:"Agent8088",c:"#d10500",ctx:"Palindrome Research Labs",when:"",metric:"",cat:"Agentic AI · Research and development",live:"https://palindromerl.com",liveLabel:"Visit Palindrome Research Labs ↗",liveShort:"palindromerl.com ↗",liveDt:"Lab website",repo:"https://github.com/palindrome-rl/AGENT8088",
  card:"I run Terminal-Bench 2.1 on small local models across four agent harnesses and read the traces to work out whether a failure came from the model or the harness.",
@@ -544,13 +532,13 @@ function page(p){const i=P.indexOf(p),pv=P[(i-1+P.length)%P.length],nx=P[(i+1)%P
   <aside class="glance" aria-label="At a glance"><h2>At a glance</h2><dl>${gl.map(g=>`<div><dt>${g[0]}</dt><dd>${g[1]}</dd></div>`).join("")}
    ${p.live?`<div><dt>${p.liveDt||"Live site"}</dt><dd><a href="${p.live}" rel="noopener">${p.live.replace(/^https:\/\/|\/$/g,"")}</a></dd></div>`:""}${p.repo?`<div><dt>Code</dt><dd><a href="${p.repo}" rel="noopener">${p.repo.replace("https://","")}</a></dd></div>`:""}</dl></aside>
   <article class="pbody">
-   ${p.results?sec("Results",`${p.results.table?`<div class="rt"><table class="res"><thead><tr>${p.results.table[0].map(h=>`<th scope="col">${h}</th>`).join("")}</tr></thead><tbody>${p.results.table.slice(1).map((r,ri)=>`<tr${p.results.hi===ri?' class="hi"':""}>${r.map((c,ci)=>ci?`<td>${c}</td>`:`<th scope="row">${c}</th>`).join("")}</tr>`).join("")}</tbody></table></div>`:""}<ul>${p.results.points.map(x=>`<li>${x}</li>`).join("")}</ul>`):""}
+   ${p.results?sec("Results",`${p.results.chart?`<figure class="chart"><button class="zoom" data-src="${p.results.chart[0]}" data-cap="${p.results.chart[1]}" aria-label="Enlarge chart"><img src="${p.results.chart[0]}" alt="${p.results.chart[1]}" loading="lazy" decoding="async"></button><figcaption>${p.results.chart[1]}</figcaption></figure>`:""}${(p.results.tables||[]).map(t=>`${t.cap?`<h3 class="sub">${t.cap}</h3>`:""}<div class="rt"><table class="res"><thead><tr>${t.rows[0].map(h=>`<th scope="col">${h}</th>`).join("")}</tr></thead><tbody>${t.rows.slice(1).map((r,ri)=>`<tr${t.hi===ri?' class="hi"':""}>${r.map((c,ci)=>ci?`<td>${c}</td>`:`<th scope="row">${c}</th>`).join("")}</tr>`).join("")}</tbody></table></div>${t.note?`<p class="tnote">${t.note}</p>`:""}`).join("")}${p.results.points?`<ul>${p.results.points.map(x=>`<li>${x}</li>`).join("")}</ul>`:""}`):""}
    ${p.measure?sec("How it's measured",`<ul>${p.measure.map(x=>`<li>${x}</li>`).join("")}</ul>`):""}
    ${sec("Why",p.problem.map(x=>`<p>${x}</p>`).join(""))}
    ${sec("How it works",`<ol class="steps">${p.how.map(h=>`<li><b>${h[0]}</b>${h[1]}</li>`).join("")}</ol>`)}
    ${p.does?sec(p.doesTitle||"Features",`<ul>${p.does.map(x=>`<li>${x}</li>`).join("")}</ul>`):""}
    ${p.film?`<section id="demo"><h2>Product video</h2>${filmHTML(false,p)}<p class="fcap">${p.fcap}</p></section>`:""}
-   ${p.tour?sec("Dashboard tour",`<div class="tour">${p.tour.map((t,k)=>`<figure><button class="zoom" data-src="${t[0]}" data-cap="${t[1]}: ${t[2]}" aria-label="Enlarge ${t[1]}"><img src="${t[0]}" alt="${t[1]} screen" loading="lazy" decoding="async"></button><figcaption><b>${t[1]}.</b> ${t[2]}</figcaption></figure>`).join("")}</div>`):""}
+   ${(p.galleries||(p.tour?[{title:"Dashboard tour",items:p.tour}]:[])).map(g=>sec(g.title,`${g.intro?`<p>${g.intro}</p>`:""}<div class="tour${g.wide?" wide":""}">${g.items.map(t=>`<figure><button class="zoom" data-src="${t[0]}" data-cap="${t[1]}: ${t[2]}" aria-label="Enlarge ${t[1]}"><img src="${t[0]}" alt="${t[1]}" loading="lazy" decoding="async"></button><figcaption><b>${t[1]}.</b> ${t[2]}</figcaption></figure>`).join("")}</div>`)).join("")}
    ${p.arch?sec("Architecture",`<figure class="arch"><button class="zoom" data-src="${p.arch.src}" data-cap="${p.arch.cap}" aria-label="Enlarge architecture diagram"><img src="${p.arch.src}" alt="${p.short} architecture diagram" loading="lazy" decoding="async"></button><figcaption>${p.arch.cap} Select to enlarge.</figcaption></figure>${tbl(p.arch.layers)}`):""}
    ${p.data?sec(p.data.title||"Data and models",`<p>${p.data.intro}</p>${p.data.tables.map(t=>`<h3 class="sub">${t[0]}</h3>${tbl(t[1])}`).join("")}`):""}
    ${p.decisions?sec("Design decisions",`<ul>${p.decisions.map(x=>`<li>${x}</li>`).join("")}</ul>`):""}
@@ -576,7 +564,7 @@ function route(){const h=location.hash.slice(1);
 addEventListener("hashchange",route);
 
 /* ---------------- nav highlight ---------------- */
-const secs=["work","experience","skills","play","contact"],navs=$$(".top nav a[href^='#']");
+const secs=["work","experience","skills","contact"],navs=$$(".top nav a[href^='#']");
 function setNav(id){navs.forEach(a=>a.classList.toggle("on",a.getAttribute("href")=="#"+id))}
 function onScroll(){if(!$("#home").hidden){let a="";secs.forEach(id=>{const e=document.getElementById(id);if(e&&e.getBoundingClientRect().top<120)a=id});setNav(a)}}
 addEventListener("scroll",onScroll,{passive:true});
@@ -600,179 +588,6 @@ $("#sems").innerHTML=SEM.map(([t,c])=>`<section><h4>${t}</h4><ul>${c.map(x=>`<li
 
 route();
 
-/* ================= optional 3D play area ================= */
-let loading=false;
-function loadThree(cb){if(window.THREE)return cb();if(loading)return;loading=true;$("#ldmsg").textContent="Loading the circuit…";
- const s=document.createElement("script");s.src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js";s.onload=cb;s.onerror=()=>{$("#ldmsg").textContent="Couldn't load the 3D scene. Check your connection and try again.";loading=false};document.head.append(s)}
-let game=null;
-$("#drive").onclick=()=>loadThree(()=>{game=game||initGame();game.start(false)});
-$("#watch").onclick=()=>loadThree(()=>{game=game||initGame();game.start(true)});
-
-function initGame(){
- const stage=$("#stage");let ok=false;try{ok=!!document.createElement("canvas").getContext("webgl")}catch(_){}
- if(!ok){$("#ldmsg").textContent="Your browser can't show 3D graphics, but every project is listed above.";return{start(){}}}
- stage.insertAdjacentHTML("beforeend",`<canvas tabindex="0" aria-label="3D race circuit. Arrow keys or W A S D to drive."></canvas>
- <div class="hud"><div class="tl">Lap <b id="g_lap">1</b> · <b id="g_t">0:00.000</b> · Best <b id="g_b">–</b> · Tyres <b id="g_ty">Medium</b></div>
- <div class="pitp" id="g_pitp" hidden><p id="g_pt">Box, box. Choose your tyres</p><div id="g_pc"><button data-c="soft"><i style="--t:#ff2a1f"></i>Soft</button><button data-c="medium"><i style="--t:#ffd400"></i>Medium</button><button data-c="hard"><i style="--t:#f2f2f2"></i>Hard</button></div></div>
- <div class="tb"><button id="g_pit">Pit stop</button><button id="g_auto" aria-pressed="false">Autopilot</button><button id="g_cam">Camera</button><button id="g_fs">Full screen</button></div>
- <div class="dash" aria-hidden="true"><div class="leds" id="g_leds">${"<i></i>".repeat(15)}</div><div class="spd"><b id="g_k">0</b><span>km/h</span><em id="g_g">N</em></div></div>
- <aside class="toast" id="g_toast" aria-live="polite"></aside>
- <div class="touch" aria-hidden="true"><div><button data-k="left">◀</button><button data-k="right">▶</button></div><div><button class="k" data-k="down">■</button><button class="g" data-k="up">▲</button></div></div>
- <div class="lights" id="g_lights">${"<div><i></i><i></i></div>".repeat(5)}</div><div class="msg" id="g_msg"></div></div>`);
- const cv=stage.querySelector("canvas"),mob=matchMedia("(pointer:coarse)").matches||innerWidth<700;
- const NIGHT=matchMedia("(prefers-color-scheme: dark)").matches&&document.documentElement.dataset.theme!=="light"||document.documentElement.dataset.theme==="dark";
- const R=new THREE.WebGLRenderer({canvas:cv,antialias:!mob,powerPreference:"high-performance"});
- R.setPixelRatio(Math.min(devicePixelRatio,mob?1.5:2));R.outputEncoding=THREE.sRGBEncoding;R.toneMapping=THREE.ACESFilmicToneMapping;R.toneMappingExposure=NIGHT?1.15:1;
- R.shadowMap.enabled=true;R.shadowMap.type=THREE.PCFSoftShadowMap;
- const scene=new THREE.Scene(),cam=new THREE.PerspectiveCamera(58,16/9,.1,2500);
- scene.background=new THREE.Color(NIGHT?0x0a0f1f:0xa9cdef);scene.fog=new THREE.Fog(NIGHT?0x121a30:0xcfe3f3,NIGHT?150:280,NIGHT?750:1200);
- {const g=new THREE.SphereGeometry(1800,32,16),top=new THREE.Color(NIGHT?0x03050d:0x3f86d6),hor=new THREE.Color(NIGHT?0x1a2340:0xd9ecfb),cs=[],ps=g.attributes.position;
-  for(let i=0;i<ps.count;i++){const y=Math.max(0,ps.getY(i)/1800),c=hor.clone().lerp(top,Math.pow(y,.6));cs.push(c.r,c.g,c.b)}
-  g.setAttribute("color",new THREE.Float32BufferAttribute(cs,3));var dome=new THREE.Mesh(g,new THREE.MeshBasicMaterial({vertexColors:true,side:THREE.BackSide,fog:false,depthWrite:false}));scene.add(dome)}
- scene.add(new THREE.HemisphereLight(NIGHT?0x6f86c8:0xdff0ff,NIGHT?0x10140c:0x4a6b2a,NIGHT?.55:.75));
- const sun=new THREE.DirectionalLight(NIGHT?0xc9d6ff:0xfff1dc,NIGHT?1.1:2.2);sun.castShadow=true;sun.shadow.mapSize.set(mob?1024:2048,mob?1024:2048);
- const sc=sun.shadow.camera;sc.left=sc.bottom=-36;sc.right=sc.top=36;sc.near=1;sc.far=200;sun.shadow.bias=-.0005;scene.add(sun,sun.target);
- const ANI=R.capabilities.getMaxAnisotropy();
- const ctex=(w,h,draw,rep)=>{const c=document.createElement("canvas");c.width=w;c.height=h;draw(c.getContext("2d"),w,h);const t=new THREE.CanvasTexture(c);t.encoding=THREE.sRGBEncoding;t.anisotropy=ANI;if(rep)t.wrapS=t.wrapT=THREE.RepeatWrapping;return t};
- const noise=(g,w,h,base,amp,n)=>{g.fillStyle=base;g.fillRect(0,0,w,h);for(let i=0;i<n;i++){const v=(Math.random()*2-1)*amp;g.fillStyle=v>0?`rgba(255,255,255,${v})`:`rgba(0,0,0,${-v})`;g.fillRect(Math.random()*w,Math.random()*h,1+Math.random()*2,1+Math.random()*2)}};
- /* track */
- const CP=[[0,0],[120,0],[220,-10],[280,-60],[290,-140],[240,-190],[160,-180],[120,-130],[60,-120],[0,-170],[-80,-200],[-170,-170],[-210,-100],[-190,-30],[-110,10],[-50,10]].map(([x,z])=>new THREE.Vector3(x*1.6,0,z*1.6));
- const curve=new THREE.CatmullRomCurve3(CP,true,"centripetal"),N=1500,LEN=curve.getLength(),ds=LEN/N,W=15,S=[],T=[],NR=[];
- for(let i=0;i<N;i++){S.push(curve.getPointAt(i/N));const tg=curve.getTangentAt(i/N);T.push(tg);NR.push(new THREE.Vector3(tg.z,0,-tg.x))}
- const K=new Float32Array(N);for(let i=0;i<N;i++)K[i]=Math.acos(Math.min(1,T[(i-3+N)%N].dot(T[(i+3)%N])))/(6*ds);
- function ribbon(o1,o2,y,mat,tl,mask){const pos=[],uv=[],nm=[],ix=[];let vi=0,run=false;
-  for(let i=0;i<=N;i++){const k=i%N;if(mask&&!mask[k]){run=false;continue}const p=S[k],n=NR[k],u=i*ds/tl;pos.push(p.x+n.x*o1,y,p.z+n.z*o1,p.x+n.x*o2,y,p.z+n.z*o2);uv.push(u,0,u,1);nm.push(0,1,0,0,1,0);if(run)ix.push(vi-2,vi,vi-1,vi-1,vi,vi+1);vi+=2;run=true}
-  const g=new THREE.BufferGeometry();g.setAttribute("position",new THREE.Float32BufferAttribute(pos,3));g.setAttribute("uv",new THREE.Float32BufferAttribute(uv,2));g.setAttribute("normal",new THREE.Float32BufferAttribute(nm,3));g.setIndex(ix);const m=new THREE.Mesh(g,mat);m.receiveShadow=true;scene.add(m)}
- ribbon(-W/2,W/2,.02,new THREE.MeshStandardMaterial({map:ctex(512,512,(g,w,h)=>noise(g,w,h,NIGHT?"#26292f":"#45484e",.1,24000),true),roughness:.92,side:THREE.DoubleSide}),7);
- const mLine=new THREE.MeshStandardMaterial({color:0xf2f2f2,roughness:.7,side:THREE.DoubleSide});ribbon(-W/2+.35,-W/2+.75,.03,mLine,10);ribbon(W/2-.75,W/2-.35,.03,mLine,10);
- const km=Array.from(K,k=>k>.012);for(let r=0;r<3;r++){const c=km.slice();for(let i=0;i<N;i++)if(c[(i+1)%N]||c[(i-1+N)%N])km[i]=true}
- const mK=new THREE.MeshStandardMaterial({map:ctex(128,16,g=>{g.fillStyle="#d6120f";g.fillRect(0,0,64,16);g.fillStyle="#f6f6f6";g.fillRect(64,0,64,16)},true),roughness:.6,side:THREE.DoubleSide});
- ribbon(-W/2-1.6,-W/2,.04,mK,3.2,km);ribbon(W/2,W/2+1.6,.04,mK,3.2,km);
- const grass=ctex(256,256,(g,w,h)=>{noise(g,w,h,NIGHT?"#16301a":"#4f8a34",.22,12000);g.globalAlpha=.1;for(let i=0;i<h;i+=32){g.fillStyle=i%64?"#000":"#fff";g.fillRect(0,i,w,16)}},true);grass.repeat.set(160,160);
- const ground=new THREE.Mesh(new THREE.PlaneGeometry(3000,3000),new THREE.MeshStandardMaterial({map:grass,roughness:1}));ground.rotation.x=-Math.PI/2;ground.receiveShadow=true;scene.add(ground);
- const sl=new THREE.Mesh(new THREE.PlaneGeometry(W,2),new THREE.MeshStandardMaterial({map:ctex(256,32,g=>{for(let x=0;x<16;x++)for(let y=0;y<2;y++){g.fillStyle=(x+y)%2?"#111":"#fafafa";g.fillRect(x*16,y*16,16,16)}})}));
- sl.geometry.rotateX(-Math.PI/2);sl.position.set(S[0].x,.05,S[0].z);sl.rotation.y=Math.atan2(T[0].x,T[0].z);scene.add(sl);
- /* barriers */
- const bStep=Math.max(1,Math.round(4.2/ds)),bOff=W/2+11,dm=new THREE.Object3D(),col=new THREE.Color();
- const bI=new THREE.InstancedMesh(new THREE.BoxGeometry(.35,.9,4.3),new THREE.MeshStandardMaterial({roughness:.35,metalness:.6}),Math.ceil(N/bStep)*2);let bi=0;
- for(let i=0;i<N;i+=bStep)for(const sd of[-1,1]){dm.position.set(S[i].x+NR[i].x*bOff*sd,.45,S[i].z+NR[i].z*bOff*sd);dm.rotation.set(0,Math.atan2(T[i].x,T[i].z),0);dm.updateMatrix();bI.setMatrixAt(bi,dm.matrix);bI.setColorAt(bi,col.set((i/bStep)%2?0xaeb5bf:0x98a0ab));bi++}
- bI.count=bi;bI.castShadow=true;scene.add(bI);
- /* trees */
- const near=(x,z,l)=>{for(let i=0;i<N;i+=6){const dx=S[i].x-x,dz=S[i].z-z;if(dx*dx+dz*dz<l*l)return true}return false};
- const tG=new THREE.BufferGeometry();{const a=new THREE.ConeGeometry(3.2,8,8).toNonIndexed();a.translate(0,-1.5,0);const b=new THREE.ConeGeometry(2.4,6.5,8).toNonIndexed();b.translate(0,2.6,0);const m=new Float32Array(a.attributes.position.array.length+b.attributes.position.array.length);m.set(a.attributes.position.array);m.set(b.attributes.position.array,a.attributes.position.array.length);tG.setAttribute("position",new THREE.BufferAttribute(m,3));tG.computeVertexNormals()}
- const tN=mob?160:360,tI=new THREE.InstancedMesh(tG,new THREE.MeshStandardMaterial({roughness:1,flatShading:true}),tN);let ti=0;
- for(let a=0;a<tN*6&&ti<tN;a++){const x=(Math.random()*2-1)*700+110,z=(Math.random()*2-1)*560-150;if(near(x,z,32))continue;const s=.7+Math.random()*.9;dm.position.set(x,6*s,z);dm.rotation.set(0,Math.random()*6,0);dm.scale.set(s,s,s);dm.updateMatrix();tI.setMatrixAt(ti,dm.matrix);tI.setColorAt(ti,col.setHSL(.3+Math.random()*.07,.45,(NIGHT?.12:.24)+Math.random()*.08));ti++}
- tI.count=ti;tI.castShadow=true;dm.scale.set(1,1,1);scene.add(tI);
- /* gantry */
- const gL=[];{const i=6,g=new THREE.Group(),mP=new THREE.MeshStandardMaterial({color:0x22252c,roughness:.5,metalness:.4});for(const sd of[-1,1]){const p=new THREE.Mesh(new THREE.BoxGeometry(.7,9,.7),mP);p.position.set(sd*(W/2+1.5),4.5,0);p.castShadow=true;g.add(p)}
-  const bm=new THREE.Mesh(new THREE.BoxGeometry(W+4,1.6,1),mP);bm.position.y=8.6;g.add(bm);for(let k=0;k<5;k++)for(let r=0;r<2;r++){const l=new THREE.Mesh(new THREE.SphereGeometry(.3,12,8),new THREE.MeshBasicMaterial({color:0x2a1517}));l.position.set(-2.4+k*1.2,8.95-r*.7,-.55);g.add(l);gL.push([k,l])}
-  g.position.copy(S[i]);g.rotation.y=Math.atan2(T[i].x,T[i].z);scene.add(g)}
- /* project gates */
- const GI=P.map((_,k)=>Math.floor(N*(.07+k*.128))%N);
- P.forEach((p,k)=>{const i=GI[k],g=new THREE.Group(),mP=new THREE.MeshStandardMaterial({color:0x1b1e25,roughness:.5,metalness:.3});
-  for(const sd of[-1,1]){const s=new THREE.Mesh(new THREE.BoxGeometry(.6,8,.6),mP);s.position.set(sd*(W/2+1),4,0);s.castShadow=true;g.add(s)}
-  const tex=ctex(1024,192,(c,w,h)=>{c.fillStyle="#0a0c12";c.fillRect(0,0,w,h);c.fillStyle=p.c;c.fillRect(0,0,170,h);c.fillRect(0,h-12,w,12);c.fillStyle="#fff";c.textBaseline="middle";c.textAlign="center";c.font="italic 900 84px 'Titillium Web',Arial,sans-serif";c.fillText(k+1,85,h/2);c.textAlign="left";let fs=74;const f=()=>c.font=`italic 900 ${fs}px 'Titillium Web',Arial,sans-serif`;f();while(c.measureText(p.t).width>810&&fs>30){fs-=2;f()}c.fillText(p.t,200,h/2-4)});
-  const mt=new THREE.MeshStandardMaterial({map:tex,emissive:0xffffff,emissiveMap:tex,emissiveIntensity:NIGHT?.6:.15,roughness:.5});
-  const ban=new THREE.Mesh(new THREE.BoxGeometry(W+3,(W+3)*192/1024,.5),[mP,mP,mP,mP,mt,mt]);ban.position.y=7.2;ban.castShadow=true;g.add(ban);
-  g.position.copy(S[i]);g.rotation.y=Math.atan2(T[i].x,T[i].z);scene.add(g)});
- /* car */
- const car=new THREE.Group(),mB=new THREE.MeshStandardMaterial({color:0xd10a10,roughness:.32,metalness:.55}),mA=new THREE.MeshStandardMaterial({color:0x111111,roughness:.4,metalness:.4}),mC=new THREE.MeshStandardMaterial({color:0x14161a,roughness:.55,metalness:.3}),mT=new THREE.MeshStandardMaterial({color:0x111214,roughness:.9}),mR=new THREE.MeshStandardMaterial({color:0x6b7078,roughness:.3,metalness:.8});
- const bx=(w,h,l,m,x,y,z)=>{const o=new THREE.Mesh(new THREE.BoxGeometry(w,h,l),m);o.position.set(x,y,z);o.castShadow=true;car.add(o);return o};
- bx(1.45,.06,4.4,mC,0,.1,-.1);bx(.62,.42,2.6,mB,0,.42,.2);{const n=new THREE.Mesh(new THREE.CylinderGeometry(.1,.31,1.7,4),mB);n.rotation.set(Math.PI/2,Math.PI/4,0);n.scale.set(1,1,.7);n.position.set(0,.34,2.15);car.add(n)}
- bx(1.95,.05,.42,mA,0,.15,2.8);bx(1.8,.05,.3,mB,0,.25,2.66);bx(.04,.32,.6,mC,.98,.22,2.75);bx(.04,.32,.6,mC,-.98,.22,2.75);bx(.48,.36,1.5,mB,.6,.36,-.35);bx(.48,.36,1.5,mB,-.6,.36,-.35);bx(.44,.5,1.6,mB,0,.72,-.75);bx(.3,.36,.45,mC,0,1,-.15);
- bx(1.02,.06,.42,mA,0,1.02,-2.25);bx(1.02,.05,.28,mB,0,.86,-2.2);bx(.04,.58,.62,mC,.53,.78,-2.22);bx(.04,.58,.62,mC,-.53,.78,-2.22);bx(.9,.14,.5,mC,0,.18,-2.2);
- {const h=new THREE.Mesh(new THREE.TorusGeometry(.33,.035,8,24,Math.PI),mC);h.rotation.set(-Math.PI/2+.15,0,0);h.position.set(0,.84,.45);car.add(h);const hl=new THREE.Mesh(new THREE.SphereGeometry(.17,16,12),new THREE.MeshStandardMaterial({color:0xffd400,roughness:.3}));hl.position.set(0,.78,.12);car.add(hl)}
- const TY={soft:["Soft",0xff2a1f],medium:["Medium",0xffd400],hard:["Hard",0xf2f2f2]};const mBand=new THREE.MeshBasicMaterial({color:TY.medium[1]});
- const wh=[];const wheel=(x,z,r,w,f)=>{const pv=new THREE.Group();pv.position.set(x,r,z);const sp=new THREE.Group();pv.add(sp);const t=new THREE.Mesh(new THREE.CylinderGeometry(r,r,w,22),mT);t.rotation.z=Math.PI/2;t.castShadow=true;sp.add(t);
-  for(const s of[-1,1]){const rim=new THREE.Mesh(new THREE.CylinderGeometry(r*.62,r*.62,.02,16),mR);rim.rotation.z=Math.PI/2;rim.position.x=s*w/2;sp.add(rim);const bd=new THREE.Mesh(new THREE.TorusGeometry(r*.8,.02,6,28),mBand);bd.rotation.y=Math.PI/2;bd.position.x=s*(w/2+.006);sp.add(bd);const sk=new THREE.Mesh(new THREE.BoxGeometry(.02,r*1.1,.06),mC);sk.position.x=s*(w/2+.012);sp.add(sk)}car.add(pv);wh.push({pv,sp,f,x0:x})};
- wheel(.86,1.62,.34,.36,1);wheel(-.86,1.62,.34,.36,1);wheel(.84,-1.58,.36,.44,0);wheel(-.84,-1.58,.36,.44,0);
- const crew=new THREE.Group();crew.visible=false;{const suit=new THREE.MeshStandardMaterial({color:0x1c2a55,roughness:.7}),hel=new THREE.MeshStandardMaterial({color:0xf2f2f2,roughness:.4}),gun=new THREE.MeshStandardMaterial({color:0x222,roughness:.5});
-  const man=(x,z,ry)=>{const g=new THREE.Group();const b=new THREE.Mesh(new THREE.CylinderGeometry(.2,.24,.95,10),suit);b.position.y=.62;b.castShadow=true;const h=new THREE.Mesh(new THREE.SphereGeometry(.15,12,10),hel);h.position.y=1.22;const a=new THREE.Mesh(new THREE.BoxGeometry(.08,.08,.5),gun);a.position.set(0,.75,.3);g.add(b,h,a);g.position.set(x,0,z);g.rotation.y=ry;g.scale.setScalar(.95);crew.add(g)};
-  man(1.75,1.62,-Math.PI/2);man(-1.75,1.62,Math.PI/2);man(1.75,-1.58,-Math.PI/2);man(-1.75,-1.58,Math.PI/2);man(0,3.5,Math.PI);man(0,-3.1,0);man(2.2,.1,-Math.PI/2)}
- car.add(crew);
- const rl=new THREE.Mesh(new THREE.BoxGeometry(.18,.1,.04),new THREE.MeshBasicMaterial({color:0x330000}));rl.position.set(0,.6,-2.18);car.add(rl);scene.add(car);
- /* state */
- const st={x:0,z:0,h:0,v:0,steer:0,idx:0},prev={x:0,z:0,h:0};
- let snap=true;const placeAt=(i,v)=>{i=(i+N)%N;st.x=S[i].x;st.z=S[i].z;st.h=Math.atan2(T[i].x,T[i].z);st.v=v||0;st.idx=i;st.steer=0;prev.x=st.x;prev.z=st.z;prev.h=st.h;snap=true};placeAt(N-22);
- const keys={up:0,down:0,left:0,right:0},KM={ArrowUp:"up",KeyW:"up",ArrowDown:"down",KeyS:"down",ArrowLeft:"left",KeyA:"left",ArrowRight:"right",KeyD:"right"};
- let auto=false,camMode=0,lap=1,lapT=0,best=null,armed=false,locked=true,shake=0,running=false,vis=true;
- const focused=()=>stage.contains(document.activeElement)||document.fullscreenElement===stage;
- addEventListener("keydown",e=>{if(!focused())return;if(KM[e.code]){keys[KM[e.code]]=1;e.preventDefault()}else if(e.code=="KeyC")cycle();else if(e.code=="KeyP")setAuto(!auto)});
- addEventListener("keyup",e=>{if(KM[e.code])keys[KM[e.code]]=0});addEventListener("blur",()=>{for(const k in keys)keys[k]=0});
- stage.querySelectorAll(".touch button").forEach(b=>{const k=b.dataset.k;b.addEventListener("pointerdown",e=>{e.preventDefault();keys[k]=1;b.classList.add("dn");b.setPointerCapture(e.pointerId)});["pointerup","pointercancel","pointerleave"].forEach(ev=>b.addEventListener(ev,()=>{keys[k]=0;b.classList.remove("dn")}))});
- const CAMS=["chase","onboard","TV"];const cycle=()=>{camMode=(camMode+1)%3;$("#g_cam").textContent="Camera: "+CAMS[camMode];snap=true};
- const setAuto=v=>{auto=v;$("#g_auto").setAttribute("aria-pressed",v)};
- $("#g_cam").onclick=cycle;$("#g_auto").onclick=()=>setAuto(!auto);
- $("#g_fs").onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await stage.requestFullscreen()}catch(_){$("#g_fs").hidden=true}};
- let pit=null;
- $("#g_pit").onclick=()=>{if(locked||pit)return;const p=$("#g_pitp");$("#g_pt").textContent="Box, box. Choose your tyres";$("#g_pc").hidden=false;p.hidden=!p.hidden};
- $("#g_pc").addEventListener("click",e=>{const b=e.target.closest("[data-c]");if(!b||pit)return;pit={ph:"stop",t:0,c:b.dataset.c,sw:0,was:auto};setAuto(false);$("#g_pc").hidden=true;$("#g_pt").textContent="Pitting…";$("#g_pit").disabled=true;cv.focus({preventScroll:true})});
- const flash=t=>{const m=$("#g_msg");m.textContent=t;m.classList.remove("on");void m.offsetWidth;m.classList.add("on")};
- let tT;const toast=k=>{const p=P[k],t=$("#g_toast");t.style.setProperty("--c",p.c);t.innerHTML=`<small>Gate ${k+1} of ${P.length}</small><h4>${p.t}</h4><p>${p.card}</p><a href="#p-${p.id}">Read the write-up →</a>`;t.classList.add("on");clearTimeout(tT);tT=setTimeout(()=>t.classList.remove("on"),7000)};
- const LP=[...stage.querySelectorAll("#g_lights div")],LEDS=[...stage.querySelectorAll("#g_leds i")];let seq=[];
- function lights(){seq.forEach(clearTimeout);seq=[];locked=true;$("#g_lights").classList.add("on");LP.forEach(d=>d.classList.remove("r"));gL.forEach(([,l])=>l.material.color.set(0x2a1517));const s=RM?100:700;
-  for(let k=0;k<5;k++)seq.push(setTimeout(()=>{LP[k].classList.add("r");gL.forEach(([j,l])=>{if(j==k)l.material.color.set(0xff1a1a)})},300+k*s));
-  seq.push(setTimeout(()=>{LP.forEach(d=>d.classList.remove("r"));gL.forEach(([,l])=>l.material.color.set(0x2a1517));$("#g_lights").classList.remove("on");locked=false;flash("Lights out!");lapT=0;armed=true},300+5*s+(RM?0:300+Math.random()*700)))}
- /* helpers */
- const fmt=t=>{const m=Math.floor(t/60),s=t-m*60;return m+":"+(s<10?"0":"")+s.toFixed(3)},wrapA=a=>{while(a>Math.PI)a-=2*Math.PI;while(a<-Math.PI)a+=2*Math.PI;return a},damp=(r,dt)=>1-Math.exp(-r*dt);
- const nearest=()=>{let b=st.idx,bd=1e18;for(let o=-25;o<=70;o++){const i=(st.idx+o+N)%N,dx=S[i].x-st.x,dz=S[i].z-st.z,d=dx*dx+dz*dz;if(d<bd){bd=d;b=i}}if(bd>3600)for(let i=0;i<N;i++){const dx=S[i].x-st.x,dz=S[i].z-st.z,d=dx*dx+dz*dz;if(d<bd){bd=d;b=i}}return b};
- const crossed=(a,b,g)=>{const d=(b-a+N)%N;if(d==0||d>N/2)return false;const e=(g-a+N)%N;return e<=d&&e>0};
- const TV=[];for(let i=0;i<N;i+=Math.round(N/12)){const n=NR[i],sd=(i/Math.round(N/12))%2?1:-1;TV.push(new THREE.Vector3(S[i].x+n.x*(bOff+16)*sd,13,S[i].z+n.z*(bOff+16)*sd))}
- const GE=[0,18,28,38,48,58,68,78,999];
- /* physics, fixed step */
- const FIX=1/120;let acc=0,thrIn=0,brkIn=0,cur={t:0,b:0};
- function physics(dt){let thr=0,brk=0,str=0;
-  if(!locked){const man=keys.up||keys.down||keys.left||keys.right;
-   if(auto&&!man){const la=Math.max(10,Math.round(st.v*.55/ds)+6),ti=(st.idx+la)%N;str=Math.max(-1,Math.min(1,wrapA(Math.atan2(S[ti].x-st.x,S[ti].z-st.z)-st.h)*3.2));
-    const win=Math.round((st.v*st.v/52)/ds)+30;let km2=0;for(let o=0;o<win;o+=3)km2=Math.max(km2,K[(st.idx+o)%N]);const vt=Math.min(84,Math.sqrt(24/Math.max(km2,.0008)));if(st.v<vt-1)thr=1;else if(st.v>vt+2)brk=Math.min(1,(st.v-vt)/10)}
-   else{if(auto&&man)setAuto(false);thrIn+=(keys.up-thrIn)*Math.min(1,dt*9);brkIn+=(keys.down-brkIn)*Math.min(1,dt*14);thr=thrIn;brk=brkIn;str=keys.left-keys.right}}
-  if(pit){thr=0;str=0;brk=1;if(pit.ph=="work")st.v=0}
-  cur.t=thr;cur.b=brk;
-  const lat=(st.x-S[st.idx].x)*NR[st.idx].x+(st.z-S[st.idx].z)*NR[st.idx].z,off=Math.abs(lat)>W/2+1.4;
-  let a=thr*(st.v<20?16:st.v<50?11:7)-brk*32*(st.v>0?1:0)-(.0011*st.v*st.v+.4)*Math.sign(st.v);if(off)a-=st.v*.9;if(keys.down&&st.v<=.5&&!locked&&!auto)a=-5;
-  st.v=Math.max(-8,Math.min(off?28:90,st.v+a*dt));if(thr<.05&&brk<.05&&Math.abs(st.v)<.3)st.v=0;
-  const mS=.48/(1+Math.abs(st.v)/11);st.steer+=(str*mS-st.steer)*Math.min(1,dt*(auto?10:6));st.h+=st.v/3.4*Math.tan(st.steer)*dt;st.x+=Math.sin(st.h)*st.v*dt;st.z+=Math.cos(st.h)*st.v*dt;
-  const pi=st.idx;st.idx=nearest();const l2=(st.x-S[st.idx].x)*NR[st.idx].x+(st.z-S[st.idx].z)*NR[st.idx].z,lim=bOff-1.4;
-  if(Math.abs(l2)>lim){const sg=Math.sign(l2);st.x=S[st.idx].x+NR[st.idx].x*lim*sg;st.z=S[st.idx].z+NR[st.idx].z*lim*sg;if(st.v>8)shake=.4;st.v*=.35;st.h+=wrapA(Math.atan2(T[st.idx].x,T[st.idx].z)-st.h)*.5;prev.x=st.x;prev.z=st.z}
-  if(st.v>0){GI.forEach((g,k)=>{if(crossed(pi,st.idx,g))toast(k)});if(crossed(pi,st.idx,0)){if(armed&&lapT>8){if(best===null||lapT<best){best=lapT;$("#g_b").textContent=fmt(best);flash(lap==1?"Lap complete":"Fastest lap!")}lap++;$("#g_lap").textContent=lap}lapT=0;armed=true}}
-  if(!locked&&armed)lapT+=dt}
- /* render */
- const look=new THREE.Vector3(),lookS=new THREE.Vector3(),camT=new THREE.Vector3(),Hd={k:-1,g:"",l:-1,t:"",f:0,b:-1};
- let camH=st.h,roll=0,pitch=0,last=performance.now(),fT=0,fN=0,pr=R.getPixelRatio();const prMax=pr,prMin=mob?.75:1;
- const size=()=>{const w=stage.clientWidth,h=stage.clientHeight;R.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix()};new ResizeObserver(size).observe(stage);size();
- const kick=()=>{if(!running&&vis&&started){running=true;last=performance.now();requestAnimationFrame(loop)}};let started=false;
- new IntersectionObserver(es=>{vis=es[0].isIntersecting;kick()}).observe(stage);document.addEventListener("visibilitychange",()=>{if(!document.hidden)kick()});
- function loop(now){if(!vis||document.hidden||!$("#home").offsetParent&&!document.fullscreenElement){running=false;return}
-  const fd=Math.min(.1,(now-last)/1000);last=now;acc+=fd;let n=0;while(acc>=FIX&&n<12){prev.x=st.x;prev.z=st.z;prev.h=st.h;physics(FIX);acc-=FIX;n++}if(n>=12)acc=0;
-  const al=acc/FIX,X=prev.x+(st.x-prev.x)*al,Z=prev.z+(st.z-prev.z)*al,H=prev.h+wrapA(st.h-prev.h)*al;
-  roll+=(-st.steer*st.v*.012-roll)*damp(8,fd);pitch+=((cur.b>.1?.014:0)-(cur.t>.1?.008:0)-pitch)*damp(6,fd);
-  let lift=0,out=0;
-  if(pit){if(pit.ph=="stop"&&Math.abs(st.v)<.4){st.v=0;pit.ph="work";pit.t=0;crew.visible=true;$("#g_pt").textContent="Stationary 0.0 s"}
-   if(pit.ph=="work"){pit.t+=fd;const t=pit.t,e=k=>k<0?0:k>1?1:k*k*(3-2*k);
-    lift=.14*(e(t/.3)-e((t-1.45)/.3));out=.95*(e((t-.35)/.4)-e((t-.9)/.45));
-    if(t>.75&&!pit.sw){pit.sw=1;mBand.color.set(TY[pit.c][1]);$("#g_ty").textContent=TY[pit.c][0]}
-    $("#g_pt").textContent="Stationary "+Math.min(t,1.9).toFixed(1)+" s";
-    if(t>1.9){crew.visible=false;$("#g_pitp").hidden=true;flash("Stationary "+t.toFixed(1)+" s");if(pit.was)setAuto(true);pit=null;snap=true;$("#g_pit").disabled=false}}}
-  car.position.set(X,lift,Z);car.rotation.set(pitch,H,roll,"YXZ");for(const w of wh){w.sp.rotation.x+=st.v*fd/.35;if(w.f)w.pv.rotation.y=st.steer*1.6;w.pv.position.x=w.x0+Math.sign(w.x0)*out}
-  const bk=cur.b>.1?1:0;if(bk!==Hd.b){Hd.b=bk;rl.material.color.set(bk?0xff2020:0x330000)}
-  const kph=Math.round(Math.abs(st.v)*3.6);if(kph!==Hd.k){Hd.k=kph;$("#g_k").textContent=kph}
-  let gi=1;while(gi<8&&Math.abs(st.v)>GE[gi])gi++;const rpm=st.v<.5?.08:Math.min(1,(Math.abs(st.v)-GE[gi-1])/(GE[gi]-GE[gi-1])*.85+.15);
-  const gs=st.v<-.3?"R":st.v<.5?"N":String(gi);if(gs!==Hd.g){Hd.g=gs;$("#g_g").textContent=gs}
-  const lit=Math.round(rpm*15);if(lit!==Hd.l){Hd.l=lit;LEDS.forEach((l,i)=>l.classList.toggle("on",i<lit))}
-  const lt=fmt(lapT);if(lt!==Hd.t){Hd.t=lt;$("#g_t").textContent=lt}
-  camH+=wrapA(H-camH)*damp(4.5,fd);const fx=Math.sin(camH),fz=Math.cos(camH);
-  if(camMode==0){camT.set(X-fx*8.5,3.1,Z-fz*8.5);snap?cam.position.copy(camT):cam.position.lerp(camT,damp(10,fd));look.set(X+fx*6,1.1,Z+fz*6);snap?lookS.copy(look):lookS.lerp(look,damp(14,fd))}
-  else if(camMode==1){const hx=Math.sin(H),hz=Math.cos(H);cam.position.set(X-hx*.1,1.34,Z-hz*.1);look.set(X+hx*22,.95,Z+hz*22);lookS.copy(look)}
-  else{let b=TV[0],bd=1e18;for(const p of TV){const d=(p.x-X)**2+(p.z-Z)**2;if(d<bd){bd=d;b=p}}if(cam.position.distanceToSquared(b)>4)cam.position.copy(b);look.set(X,1,Z);snap?lookS.copy(look):lookS.lerp(look,damp(6,fd))}
-  if(pit&&pit.ph=="work"){const a=H+1.05+pit.t*.35;cam.position.set(X+Math.sin(a)*7.2,2.4,Z+Math.cos(a)*7.2);lookS.set(X,.45,Z)}
-  snap=false;if(shake>0){shake=Math.max(0,shake-fd);cam.position.x+=(Math.random()-.5)*shake;cam.position.y+=(Math.random()-.5)*shake}
-  cam.lookAt(lookS);const fov=(camMode==1?72:58)+Math.abs(st.v)*.16;if(Math.abs(fov-Hd.f)>.05){Hd.f=fov;cam.fov=fov;cam.updateProjectionMatrix()}
-  sun.position.set(X+40,70,Z+25);sun.target.position.set(X,0,Z);dome.position.set(X,0,Z);
-  fT+=fd;fN++;if(fT>2){const ms=fT/fN*1000;if(ms>21&&pr>prMin){pr=Math.max(prMin,pr-.25);R.setPixelRatio(pr);size()}else if(ms<12&&pr<prMax){pr=Math.min(prMax,pr+.25);R.setPixelRatio(pr);size()}fT=0;fN=0}
-  R.render(scene,cam);requestAnimationFrame(loop)}
- return{start(a){$("#poster").hidden=true;started=true;setAuto(a);placeAt(N-22);lap=1;best=null;$("#g_lap").textContent=1;$("#g_b").textContent="–";cv.focus({preventScroll:true});kick();lights()}}
-}
-addEventListener("hashchange",()=>{if(game&&!location.hash.startsWith("#p-"))setTimeout(()=>dispatchEvent(new Event("scroll")),0)});
 }
 </script>
 <script>{const h=document.querySelector(".hero h1");if(h)new IntersectionObserver(es=>document.documentElement.classList.toggle("atname",es[0].isIntersecting)).observe(h)}</script>
